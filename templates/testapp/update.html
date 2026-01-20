@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<title>Update Form </title>
+{% extends 'testapp/base.html' %}
+
+
+{% block bodyBlock %}
+<h1>Update Employee Page</h1>
+<hr>
+<form action="" method="post">
+    {{ form.as_p }}
+    {% csrf_token %}
+    <input  class="btn btn-primary" type="submit" value="Update Record" >
+</form>
+{% endblock %}

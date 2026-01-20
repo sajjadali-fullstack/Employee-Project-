@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+{% extends 'testapp/base.html' %}
+
+{% block bodyBlock %}
+<h1>Insert Employee Page</h1>
+<hr>
+
+<form  method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <input type="submit" value="Insert Record">
+</form>
+
+{% endblock %}
